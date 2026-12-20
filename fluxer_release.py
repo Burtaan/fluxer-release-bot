@@ -16,7 +16,7 @@ STATE_FILE = Path("fluxer_state.json")
 WEBHOOK_URL = os.environ.get("FLUXER_WEBHOOK_URL")
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 
-BOT_NAME = "Fluxer | Releases"
+BOT_NAME = "Hampus Kraft"
 EMBED_COLOR = 0x4F8FD6
 
 SESSION = requests.Session()
